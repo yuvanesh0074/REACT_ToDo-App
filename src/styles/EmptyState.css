@@ -1,0 +1,20 @@
+.empty-state{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:50px 20px;
+text-align:center;
+color:#777;
+}
+.empty-icon{
+font-size:80px;
+margin-bottom:20px;
+color:#4f46e5;
+}
+.empty-state h2{
+margin-bottom:10px;
+}
+body.dark .empty-state{
+color:#d1d5db;
+}

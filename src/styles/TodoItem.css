@@ -1,0 +1,184 @@
+.todo-card{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#ffffff;
+padding:20px;
+margin-bottom:18px;
+border-radius:16px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.3s;
+border-left:5px solid transparent;
+}
+
+.todo-card:hover{
+transform:translateY(-4px);
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.completed-card{
+background:#f0fdf4;
+border-left:5px solid #22c55e;
+}
+
+.todo-left{
+flex:1;
+}
+
+.todo-left h3{
+font-size:18px;
+font-weight:600;
+color:#111827;
+margin-bottom:8px;
+word-break:break-word;
+}
+
+.completed{
+color:#16a34a;
+}
+
+.task-date{
+font-size:13px;
+color:#6b7280;
+}
+
+.todo-actions{
+display:flex;
+align-items:center;
+gap:10px;
+margin-left:20px;
+flex-wrap:wrap;
+justify-content:flex-end;
+}
+
+.todo-actions button{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+padding:10px 16px;
+border:none;
+border-radius:10px;
+font-size:14px;
+font-weight:600;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+.todo-actions button span{
+display:inline-block;
+}
+
+.todo-actions button:hover{
+transform:scale(1.08);
+}
+
+.done-btn{
+background:#22c55e;
+}
+
+.done-btn:hover{
+background:#16a34a;
+}
+
+.edit-btn{
+background:#3b82f6;
+}
+
+.edit-btn:hover{
+background:#2563eb;
+}
+
+.save-btn{
+background:#06b6d4;
+}
+
+.save-btn:hover{
+background:#0891b2;
+}
+
+.cancel-btn{
+background:#6b7280;
+}
+
+.cancel-btn:hover{
+background:#4b5563;
+}
+
+.delete-btn{
+background:#ef4444;
+}
+
+.delete-btn:hover{
+background:#dc2626;
+}
+
+.edit-input{
+width:100%;
+padding:12px;
+font-size:16px;
+border:2px solid #4f46e5;
+border-radius:10px;
+outline:none;
+}
+
+body.dark .todo-card{
+background:#374151;
+}
+
+body.dark .completed-card{
+background:#14532d;
+border-left-color:#22c55e;
+}
+
+body.dark .todo-left h3{
+color:#ffffff;
+}
+
+body.dark .completed{
+color:#86efac;
+}
+
+body.dark .task-date{
+color:#d1d5db;
+}
+
+body.dark .edit-input{
+background:#111827;
+border-color:#6366f1;
+color:white;
+}
+
+@media(max-width:768px){
+
+.todo-card{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.todo-actions{
+margin-top:18px;
+margin-left:0;
+width:100%;
+justify-content:space-between;
+}
+
+.todo-actions button{
+flex:1;
+}
+
+}
+
+@media(max-width:500px){
+
+.todo-actions{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.todo-actions button{
+width:100%;
+}
+
+}
